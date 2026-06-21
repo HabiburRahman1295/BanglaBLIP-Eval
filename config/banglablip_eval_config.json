@@ -1,0 +1,37 @@
+{
+  "project_name": "BanglaBLIP-Eval",
+  "description": "Translation-assisted evaluation of BLIP-2 for low-resource Bangla visual question answering.",
+  "dataset": {
+    "name": "VQAv2 validation subset",
+    "sample_size": 500,
+    "unique_images": 500,
+    "question_types": [
+      "action",
+      "attribute",
+      "color",
+      "counting",
+      "object",
+      "other",
+      "relation",
+      "scene",
+      "yes_no"
+    ]
+  },
+  "models": {
+    "vision_language_model": "BLIP-2",
+    "training": "No fine-tuning; zero-shot evaluation"
+  },
+  "evaluation_methods": [
+    "English Oracle",
+    "MT-English / Translation-Assisted",
+    "Romanized Bangla",
+    "Code-Mixed Bangla",
+    "Direct Bangla"
+  ],
+  "paths": {
+    "notebook": "notebooks/BanglaBLIP_Eval.ipynb",
+    "results_dir": "results",
+    "figures_dir": "figures",
+    
+  }
+}

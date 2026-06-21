@@ -1,0 +1,501 @@
+image_id,question_id,image_path,question_en_original,expected_answer_en_original,question_bn,expected_answer_bn,source_dataset
+262148,262148000,/content/outputs/vqav2_selected_images/COCO_val2014_000000262148.jpg,Where is he looking?,down,,,VQAv2-val2014
+393225,393225000,/content/outputs/vqav2_selected_images/COCO_val2014_000000393225.jpg,What website copyrighted the picture?,foodiebakercom,,,VQAv2-val2014
+393226,393226000,/content/outputs/vqav2_selected_images/COCO_val2014_000000393226.jpg,What is the man doing in the street?,walking,,,VQAv2-val2014
+240301,240301000,/content/outputs/vqav2_selected_images/COCO_val2014_000000240301.jpg,Why is there a gap between the roof and wall?,yes,,,VQAv2-val2014
+131089,131089000,/content/outputs/vqav2_selected_images/COCO_val2014_000000131089.jpg,What color is the grass in this picture?,green,,,VQAv2-val2014
+262162,262162000,/content/outputs/vqav2_selected_images/COCO_val2014_000000262162.jpg,Is that a folding chair?,no,,,VQAv2-val2014
+393243,393243000,/content/outputs/vqav2_selected_images/COCO_val2014_000000393243.jpg,Will this kid leave the powdered sugar on his face?,yes,,,VQAv2-val2014
+262175,262175000,/content/outputs/vqav2_selected_images/COCO_val2014_000000262175.jpg,Is the man's tie purple?,no,,,VQAv2-val2014
+131108,131108000,/content/outputs/vqav2_selected_images/COCO_val2014_000000131108.jpg,Is this photo color?,no,,,VQAv2-val2014
+393254,393254000,/content/outputs/vqav2_selected_images/COCO_val2014_000000393254.jpg,What does the sentence on the top say?,this is camping,,,VQAv2-val2014
+42,42000,/content/outputs/vqav2_selected_images/COCO_val2014_000000000042.jpg,What color are the gym shoes?,white,,,VQAv2-val2014
+131115,131115000,/content/outputs/vqav2_selected_images/COCO_val2014_000000131115.jpg,Are there players in the dugout?,yes,,,VQAv2-val2014
+262189,262189000,/content/outputs/vqav2_selected_images/COCO_val2014_000000262189.jpg,How many signs?,4,,,VQAv2-val2014
+393266,393266000,/content/outputs/vqav2_selected_images/COCO_val2014_000000393266.jpg,What color is the sign?,red and yellow,,,VQAv2-val2014
+393267,393267000,/content/outputs/vqav2_selected_images/COCO_val2014_000000393267.jpg,What color is the woman's shirt on the left?,black,,,VQAv2-val2014
+262197,262197000,/content/outputs/vqav2_selected_images/COCO_val2014_000000262197.jpg,How many skyscrapers are there?,2,,,VQAv2-val2014
+393271,393271000,/content/outputs/vqav2_selected_images/COCO_val2014_000000393271.jpg,Is it still snowing in the picture?,yes,,,VQAv2-val2014
+262200,262200000,/content/outputs/vqav2_selected_images/COCO_val2014_000000262200.jpg,Is this an adult party?,no,,,VQAv2-val2014
+393274,393274000,/content/outputs/vqav2_selected_images/COCO_val2014_000000393274.jpg,What is this vehicle?,train,,,VQAv2-val2014
+131131,131131000,/content/outputs/vqav2_selected_images/COCO_val2014_000000131131.jpg,What type of cat is this?,tabby,,,VQAv2-val2014
+393277,393277000,/content/outputs/vqav2_selected_images/COCO_val2014_000000393277.jpg,Are there any tour buses?,no,,,VQAv2-val2014
+393282,393282000,/content/outputs/vqav2_selected_images/COCO_val2014_000000393282.jpg,Is the giraffe a baby?,yes,,,VQAv2-val2014
+393284,393284000,/content/outputs/vqav2_selected_images/COCO_val2014_000000393284.jpg,Is this a beach scene?,no,,,VQAv2-val2014
+393288,393288000,/content/outputs/vqav2_selected_images/COCO_val2014_000000393288.jpg,What kind of building is this?,church,,,VQAv2-val2014
+524361,524361000,/content/outputs/vqav2_selected_images/COCO_val2014_000000524361.jpg,Where is the bird?,on metal,,,VQAv2-val2014
+74,74000,/content/outputs/vqav2_selected_images/COCO_val2014_000000000074.jpg,Does this dog have a collar?,no,,,VQAv2-val2014
+131152,131152000,/content/outputs/vqav2_selected_images/COCO_val2014_000000131152.jpg,Are any of these people wearing a wetsuit?,yes,,,VQAv2-val2014
+262227,262227000,/content/outputs/vqav2_selected_images/COCO_val2014_000000262227.jpg,Are there pill bottles?,no,,,VQAv2-val2014
+262228,262228000,/content/outputs/vqav2_selected_images/COCO_val2014_000000262228.jpg,What is the ground made of?,bricks,,,VQAv2-val2014
+262229,262229000,/content/outputs/vqav2_selected_images/COCO_val2014_000000262229.jpg,What is gliding in the air?,nothing,,,VQAv2-val2014
+131159,131159000,/content/outputs/vqav2_selected_images/COCO_val2014_000000131159.jpg,Where is the bear sitting?,car floor,,,VQAv2-val2014
+262235,262235000,/content/outputs/vqav2_selected_images/COCO_val2014_000000262235.jpg,What type of facial expression does the woman have?,smile,,,VQAv2-val2014
+524382,524382000,/content/outputs/vqav2_selected_images/COCO_val2014_000000524382.jpg,What brand of dogs are these?,beagles,,,VQAv2-val2014
+262242,262242000,/content/outputs/vqav2_selected_images/COCO_val2014_000000262242.jpg,What is the women's racket touching?,ball,,,VQAv2-val2014
+131171,131171000,/content/outputs/vqav2_selected_images/COCO_val2014_000000131171.jpg,Is this bread?,yes,,,VQAv2-val2014
+262161,262161000,/content/outputs/vqav2_selected_images/COCO_val2014_000000262161.jpg,How many exhaust pipes are shown in this photo?,1,,,VQAv2-val2014
+524392,524392000,/content/outputs/vqav2_selected_images/COCO_val2014_000000524392.jpg,What color is the fridge?,silver,,,VQAv2-val2014
+262262,262262000,/content/outputs/vqav2_selected_images/COCO_val2014_000000262262.jpg,Is the time correct?,yes,,,VQAv2-val2014
+393338,393338000,/content/outputs/vqav2_selected_images/COCO_val2014_000000393338.jpg,What  2 colors are the flowers?,red and yellow,,,VQAv2-val2014
+262274,262274000,/content/outputs/vqav2_selected_images/COCO_val2014_000000262274.jpg,Who left their surfboard?,lifeguard,,,VQAv2-val2014
+262275,262275000,/content/outputs/vqav2_selected_images/COCO_val2014_000000262275.jpg,How old is the girl?,6,,,VQAv2-val2014
+133,133000,/content/outputs/vqav2_selected_images/COCO_val2014_000000000133.jpg,What color is lamp?,blue,,,VQAv2-val2014
+131207,131207000,/content/outputs/vqav2_selected_images/COCO_val2014_000000131207.jpg,How many birds?,2,,,VQAv2-val2014
+136,136000,/content/outputs/vqav2_selected_images/COCO_val2014_000000000136.jpg,Is this in a museum?,no,,,VQAv2-val2014
+139,139000,/content/outputs/vqav2_selected_images/COCO_val2014_000000000139.jpg,What is the woman in the room doing?,talking,,,VQAv2-val2014
+262284,262284000,/content/outputs/vqav2_selected_images/COCO_val2014_000000262284.jpg,How many sets of doors are open?,1,,,VQAv2-val2014
+143,143000,/content/outputs/vqav2_selected_images/COCO_val2014_000000000143.jpg,What color is the tip of the birds' tails?,yellow,,,VQAv2-val2014
+240323,240323000,/content/outputs/vqav2_selected_images/COCO_val2014_000000240323.jpg,Is there meat on this plate?,yes,,,VQAv2-val2014
+524436,524436000,/content/outputs/vqav2_selected_images/COCO_val2014_000000524436.jpg,Is there a woman sitting on this bench??,yes,,,VQAv2-val2014
+393372,393372000,/content/outputs/vqav2_selected_images/COCO_val2014_000000393372.jpg,Is her hair blue?,yes,,,VQAv2-val2014
+524450,524450000,/content/outputs/vqav2_selected_images/COCO_val2014_000000524450.jpg,What type of trucks are in the photo?,bus,,,VQAv2-val2014
+164,164000,/content/outputs/vqav2_selected_images/COCO_val2014_000000000164.jpg,How many paper towel rolls?,1,,,VQAv2-val2014
+524456,524456000,/content/outputs/vqav2_selected_images/COCO_val2014_000000524456.jpg,How many mice are on the desk?,1,,,VQAv2-val2014
+524459,524459000,/content/outputs/vqav2_selected_images/COCO_val2014_000000524459.jpg,What kind of animal is on the Guinness poster?,toucan,,,VQAv2-val2014
+436936,436936000,/content/outputs/vqav2_selected_images/COCO_val2014_000000436936.jpg,How many animals are visible?,1,,,VQAv2-val2014
+262323,262323000,/content/outputs/vqav2_selected_images/COCO_val2014_000000262323.jpg,What is behind the giraffe?,ostrich,,,VQAv2-val2014
+262325,262325000,/content/outputs/vqav2_selected_images/COCO_val2014_000000262325.jpg,How green are the vegetables?,very,,,VQAv2-val2014
+262334,262334000,/content/outputs/vqav2_selected_images/COCO_val2014_000000262334.jpg,Is this indoors?,yes,,,VQAv2-val2014
+192,192000,/content/outputs/vqav2_selected_images/COCO_val2014_000000000192.jpg,What sport is being played?,baseball,,,VQAv2-val2014
+393410,393410000,/content/outputs/vqav2_selected_images/COCO_val2014_000000393410.jpg,Is this a propeller plane?,no,,,VQAv2-val2014
+393411,393411000,/content/outputs/vqav2_selected_images/COCO_val2014_000000393411.jpg,Is the door closed?,yes,,,VQAv2-val2014
+196,196000,/content/outputs/vqav2_selected_images/COCO_val2014_000000000196.jpg,What is the yellow food?,corn,,,VQAv2-val2014
+131273,131273000,/content/outputs/vqav2_selected_images/COCO_val2014_000000131273.jpg,Which type of dog?,husky,,,VQAv2-val2014
+262347,262347000,/content/outputs/vqav2_selected_images/COCO_val2014_000000262347.jpg,Is this a farmers market?,no,,,VQAv2-val2014
+131276,131276000,/content/outputs/vqav2_selected_images/COCO_val2014_000000131276.jpg,Are all the people of the same race?,yes,,,VQAv2-val2014
+393421,393421000,/content/outputs/vqav2_selected_images/COCO_val2014_000000393421.jpg,What room is pictured?,bedroom,,,VQAv2-val2014
+393423,393423000,/content/outputs/vqav2_selected_images/COCO_val2014_000000393423.jpg,What are these animals?,giraffes,,,VQAv2-val2014
+131280,131280000,/content/outputs/vqav2_selected_images/COCO_val2014_000000131280.jpg,What color is the lettering on shirts?,red,,,VQAv2-val2014
+262353,262353000,/content/outputs/vqav2_selected_images/COCO_val2014_000000262353.jpg,How many people are there?,8,,,VQAv2-val2014
+131282,131282000,/content/outputs/vqav2_selected_images/COCO_val2014_000000131282.jpg,What words are on the cup?,allstate,,,VQAv2-val2014
+524502,524502000,/content/outputs/vqav2_selected_images/COCO_val2014_000000524502.jpg,What is the red object in this picture?,fire hydrant,,,VQAv2-val2014
+262360,262360000,/content/outputs/vqav2_selected_images/COCO_val2014_000000262360.jpg,Is this a glass flower vase?,yes,,,VQAv2-val2014
+524507,524507000,/content/outputs/vqav2_selected_images/COCO_val2014_000000524507.jpg,Are cars allowed?,no,,,VQAv2-val2014
+131295,131295000,/content/outputs/vqav2_selected_images/COCO_val2014_000000131295.jpg,How many vehicles are in the picture?,1,,,VQAv2-val2014
+262371,262371000,/content/outputs/vqav2_selected_images/COCO_val2014_000000262371.jpg,Is this cat ready for bed?,yes,,,VQAv2-val2014
+262376,262376000,/content/outputs/vqav2_selected_images/COCO_val2014_000000262376.jpg,Are flowers on the Umbrellas?,yes,,,VQAv2-val2014
+241,241000,/content/outputs/vqav2_selected_images/COCO_val2014_000000000241.jpg,What is he sitting on?,chair,,,VQAv2-val2014
+262386,262386000,/content/outputs/vqav2_selected_images/COCO_val2014_000000262386.jpg,How many rolls of toilet paper are there?,1,,,VQAv2-val2014
+524533,524533000,/content/outputs/vqav2_selected_images/COCO_val2014_000000524533.jpg,What is the bus advertising?,outlookcom,,,VQAv2-val2014
+262391,262391000,/content/outputs/vqav2_selected_images/COCO_val2014_000000262391.jpg,Can you see through these curtains?,no,,,VQAv2-val2014
+524536,524536000,/content/outputs/vqav2_selected_images/COCO_val2014_000000524536.jpg,What is this guy doing?,holding his tie,,,VQAv2-val2014
+510657,510657000,/content/outputs/vqav2_selected_images/COCO_val2014_000000510657.jpg,Are they all happy?,yes,,,VQAv2-val2014
+262396,262396000,/content/outputs/vqav2_selected_images/COCO_val2014_000000262396.jpg,What is the cat laying on?,chair,,,VQAv2-val2014
+393469,393469000,/content/outputs/vqav2_selected_images/COCO_val2014_000000393469.jpg,Is it cold?,yes,,,VQAv2-val2014
+257,257000,/content/outputs/vqav2_selected_images/COCO_val2014_000000000257.jpg,What color is the car on the far right?,red,,,VQAv2-val2014
+262404,262404000,/content/outputs/vqav2_selected_images/COCO_val2014_000000262404.jpg,What color is the cake frosting?,green,,,VQAv2-val2014
+393478,393478000,/content/outputs/vqav2_selected_images/COCO_val2014_000000393478.jpg,What 2 colors are on the front of the train?,yellow and green,,,VQAv2-val2014
+131335,131335000,/content/outputs/vqav2_selected_images/COCO_val2014_000000131335.jpg,Are those two clocks on the front of the building?,no,,,VQAv2-val2014
+524333,524333000,/content/outputs/vqav2_selected_images/COCO_val2014_000000524333.jpg,What are the tables and chairs made out of?,wood,,,VQAv2-val2014
+262425,262425000,/content/outputs/vqav2_selected_images/COCO_val2014_000000262425.jpg,Is it sunny?,no,,,VQAv2-val2014
+283,283000,/content/outputs/vqav2_selected_images/COCO_val2014_000000000283.jpg,What is the brand of wine?,cupcake,,,VQAv2-val2014
+285,285000,/content/outputs/vqav2_selected_images/COCO_val2014_000000000285.jpg,Is the bear sitting?,yes,,,VQAv2-val2014
+524575,524575000,/content/outputs/vqav2_selected_images/COCO_val2014_000000524575.jpg,Is it cold?,no,,,VQAv2-val2014
+524577,524577000,/content/outputs/vqav2_selected_images/COCO_val2014_000000524577.jpg,What time is this?,11:10,,,VQAv2-val2014
+294,294000,/content/outputs/vqav2_selected_images/COCO_val2014_000000000294.jpg,Is this the kitchen?,yes,,,VQAv2-val2014
+393511,393511000,/content/outputs/vqav2_selected_images/COCO_val2014_000000393511.jpg,Are these people dining together?,yes,,,VQAv2-val2014
+262440,262440000,/content/outputs/vqav2_selected_images/COCO_val2014_000000262440.jpg,Is the toilet seat up or down?,down,,,VQAv2-val2014
+393513,393513000,/content/outputs/vqav2_selected_images/COCO_val2014_000000393513.jpg,Is the man skating on a fence?,yes,,,VQAv2-val2014
+393523,393523000,/content/outputs/vqav2_selected_images/COCO_val2014_000000393523.jpg,Can you go swimming in this picture?,yes,,,VQAv2-val2014
+524601,524601000,/content/outputs/vqav2_selected_images/COCO_val2014_000000524601.jpg,What color shirt is the person to the farthest right wearing?,white,,,VQAv2-val2014
+131386,131386000,/content/outputs/vqav2_selected_images/COCO_val2014_000000131386.jpg,What color are their wing tips?,yellow,,,VQAv2-val2014
+262460,262460000,/content/outputs/vqav2_selected_images/COCO_val2014_000000262460.jpg,What is in the background on the shelves?,shirts,,,VQAv2-val2014
+131390,131390000,/content/outputs/vqav2_selected_images/COCO_val2014_000000131390.jpg,Is it afternoon?,yes,,,VQAv2-val2014
+262466,262466000,/content/outputs/vqav2_selected_images/COCO_val2014_000000262466.jpg,Are flowers fresh?,yes,,,VQAv2-val2014
+524611,524611000,/content/outputs/vqav2_selected_images/COCO_val2014_000000524611.jpg,How many helicopters are in the sky?,1,,,VQAv2-val2014
+262471,262471000,/content/outputs/vqav2_selected_images/COCO_val2014_000000262471.jpg,Has the grass been mowed?,yes,,,VQAv2-val2014
+328,328000,/content/outputs/vqav2_selected_images/COCO_val2014_000000000328.jpg,What are the men sitting on?,bench,,,VQAv2-val2014
+21900,21900000,/content/outputs/vqav2_selected_images/COCO_val2014_000000021900.jpg,Is the rider a child or an adult?,adult,,,VQAv2-val2014
+393547,393547000,/content/outputs/vqav2_selected_images/COCO_val2014_000000393547.jpg,Is the cat looking at the camera?,no,,,VQAv2-val2014
+262476,262476000,/content/outputs/vqav2_selected_images/COCO_val2014_000000262476.jpg,Are the people having a party?,yes,,,VQAv2-val2014
+524621,524621000,/content/outputs/vqav2_selected_images/COCO_val2014_000000524621.jpg,How many birds are there?,0,,,VQAv2-val2014
+338,338000,/content/outputs/vqav2_selected_images/COCO_val2014_000000000338.jpg,Is this a bedroom?,no,,,VQAv2-val2014
+524627,524627000,/content/outputs/vqav2_selected_images/COCO_val2014_000000524627.jpg,Are there any teenagers?,yes,,,VQAv2-val2014
+393557,393557000,/content/outputs/vqav2_selected_images/COCO_val2014_000000393557.jpg,How many zebras are present?,2,,,VQAv2-val2014
+262487,262487000,/content/outputs/vqav2_selected_images/COCO_val2014_000000262487.jpg,What color uniform is the batter wearing?,white,,,VQAv2-val2014
+131416,131416000,/content/outputs/vqav2_selected_images/COCO_val2014_000000131416.jpg,What is on the meat?,cheese,,,VQAv2-val2014
+131418,131418000,/content/outputs/vqav2_selected_images/COCO_val2014_000000131418.jpg,Is this a color photograph?,no,,,VQAv2-val2014
+546191,546191000,/content/outputs/vqav2_selected_images/COCO_val2014_000000546191.jpg,Is the man flying a kite?,yes,,,VQAv2-val2014
+524637,524637000,/content/outputs/vqav2_selected_images/COCO_val2014_000000524637.jpg,What is on the floor?,nothing,,,VQAv2-val2014
+524638,524638000,/content/outputs/vqav2_selected_images/COCO_val2014_000000524638.jpg,Is there a boy?,yes,,,VQAv2-val2014
+393569,393569000,/content/outputs/vqav2_selected_images/COCO_val2014_000000393569.jpg,Is the bathroom clean?,yes,,,VQAv2-val2014
+524642,524642000,/content/outputs/vqav2_selected_images/COCO_val2014_000000524642.jpg,Is the room cluttered?,no,,,VQAv2-val2014
+357,357000,/content/outputs/vqav2_selected_images/COCO_val2014_000000000357.jpg,Who are the men in black?,umpires,,,VQAv2-val2014
+359,359000,/content/outputs/vqav2_selected_images/COCO_val2014_000000000359.jpg,Overcast or sunny?,overcast,,,VQAv2-val2014
+360,360000,/content/outputs/vqav2_selected_images/COCO_val2014_000000000360.jpg,Are trees visible?,yes,,,VQAv2-val2014
+262505,262505000,/content/outputs/vqav2_selected_images/COCO_val2014_000000262505.jpg,Are the cars on the road?,yes,,,VQAv2-val2014
+393578,393578000,/content/outputs/vqav2_selected_images/COCO_val2014_000000393578.jpg,Is this a train?,no,,,VQAv2-val2014
+262509,262509000,/content/outputs/vqav2_selected_images/COCO_val2014_000000262509.jpg,Are the boats seaworthy?,yes,,,VQAv2-val2014
+393583,393583000,/content/outputs/vqav2_selected_images/COCO_val2014_000000393583.jpg,What does the red sign say?,stop,,,VQAv2-val2014
+524656,524656000,/content/outputs/vqav2_selected_images/COCO_val2014_000000524656.jpg,Where would someone find something to dry their hands with in this photo?,microwave,,,VQAv2-val2014
+568040,568040000,/content/outputs/vqav2_selected_images/COCO_val2014_000000568040.jpg,Is the elephants trunk curled?,no,,,VQAv2-val2014
+262514,262514000,/content/outputs/vqav2_selected_images/COCO_val2014_000000262514.jpg,Is this toilet ready to use?,no,,,VQAv2-val2014
+131444,131444000,/content/outputs/vqav2_selected_images/COCO_val2014_000000131444.jpg,Has this man ever been President of the United States?,no,,,VQAv2-val2014
+43753,43753000,/content/outputs/vqav2_selected_images/COCO_val2014_000000043753.jpg,What does the man's clothes tell you about the weather?,warm,,,VQAv2-val2014
+524665,524665000,/content/outputs/vqav2_selected_images/COCO_val2014_000000524665.jpg,What are the subjects doing?,hiking,,,VQAv2-val2014
+262522,262522000,/content/outputs/vqav2_selected_images/COCO_val2014_000000262522.jpg,Is there a storm coming?,yes,,,VQAv2-val2014
+131453,131453000,/content/outputs/vqav2_selected_images/COCO_val2014_000000131453.jpg,Are these called bison?,no,,,VQAv2-val2014
+262531,262531000,/content/outputs/vqav2_selected_images/COCO_val2014_000000262531.jpg,Is anyone watching the skater?,yes,,,VQAv2-val2014
+524681,524681000,/content/outputs/vqav2_selected_images/COCO_val2014_000000524681.jpg,Is the woman standing?,yes,,,VQAv2-val2014
+395,395000,/content/outputs/vqav2_selected_images/COCO_val2014_000000000395.jpg,What color is the man's jacket?,orange,,,VQAv2-val2014
+397,397000,/content/outputs/vqav2_selected_images/COCO_val2014_000000000397.jpg,What is the leafy substance?,basil,,,VQAv2-val2014
+400,400000,/content/outputs/vqav2_selected_images/COCO_val2014_000000000400.jpg,What is written on the boat?,e-820 cr ms 815 aj,,,VQAv2-val2014
+524694,524694000,/content/outputs/vqav2_selected_images/COCO_val2014_000000524694.jpg,Is the giraffe eating food?,yes,,,VQAv2-val2014
+524702,524702000,/content/outputs/vqav2_selected_images/COCO_val2014_000000524702.jpg,How many people are wearing socks?,3,,,VQAv2-val2014
+415,415000,/content/outputs/vqav2_selected_images/COCO_val2014_000000000415.jpg,Is the player right handed?,yes,,,VQAv2-val2014
+546203,546203000,/content/outputs/vqav2_selected_images/COCO_val2014_000000546203.jpg,What time of year is this?,winter,,,VQAv2-val2014
+131493,131493000,/content/outputs/vqav2_selected_images/COCO_val2014_000000131493.jpg,How many boats are on the water?,4,,,VQAv2-val2014
+131494,131494000,/content/outputs/vqav2_selected_images/COCO_val2014_000000131494.jpg,What color is the motorcycle?,black,,,VQAv2-val2014
+131497,131497000,/content/outputs/vqav2_selected_images/COCO_val2014_000000131497.jpg,Is the dog's collar red?,no,,,VQAv2-val2014
+428,428000,/content/outputs/vqav2_selected_images/COCO_val2014_000000000428.jpg,What is around the baby's neck?,tie,,,VQAv2-val2014
+393647,393647000,/content/outputs/vqav2_selected_images/COCO_val2014_000000393647.jpg,What are the blue numbers on the bus?,2635,,,VQAv2-val2014
+262576,262576000,/content/outputs/vqav2_selected_images/COCO_val2014_000000262576.jpg,What make and model is the laptop?,apple macbook,,,VQAv2-val2014
+524725,524725000,/content/outputs/vqav2_selected_images/COCO_val2014_000000524725.jpg,Is there snow in the picture?,yes,,,VQAv2-val2014
+73,73000,/content/outputs/vqav2_selected_images/COCO_val2014_000000000073.jpg,What is the license number?,sv-6260,,,VQAv2-val2014
+393659,393659000,/content/outputs/vqav2_selected_images/COCO_val2014_000000393659.jpg,Are the lights on?,yes,,,VQAv2-val2014
+131516,131516000,/content/outputs/vqav2_selected_images/COCO_val2014_000000131516.jpg,Can all of the body parts of this stuffed animal be seen?,no,,,VQAv2-val2014
+262594,262594000,/content/outputs/vqav2_selected_images/COCO_val2014_000000262594.jpg,What color are the rider's gloves?,black,,,VQAv2-val2014
+524742,524742000,/content/outputs/vqav2_selected_images/COCO_val2014_000000524742.jpg,What color is the wall?,blue,,,VQAv2-val2014
+131527,131527000,/content/outputs/vqav2_selected_images/COCO_val2014_000000131527.jpg,Is this vegetable cooked?,no,,,VQAv2-val2014
+393674,393674000,/content/outputs/vqav2_selected_images/COCO_val2014_000000393674.jpg,Is this a little league baseball player?,no,,,VQAv2-val2014
+459,459000,/content/outputs/vqav2_selected_images/COCO_val2014_000000000459.jpg,What is the man holding?,camera,,,VQAv2-val2014
+262605,262605000,/content/outputs/vqav2_selected_images/COCO_val2014_000000262605.jpg,What color are the walls?,white,,,VQAv2-val2014
+262608,262608000,/content/outputs/vqav2_selected_images/COCO_val2014_000000262608.jpg,What is this?,food,,,VQAv2-val2014
+262609,262609000,/content/outputs/vqav2_selected_images/COCO_val2014_000000262609.jpg,Are the vehicles driving towards the cameras?,yes,,,VQAv2-val2014
+393682,393682000,/content/outputs/vqav2_selected_images/COCO_val2014_000000393682.jpg,What is on the plate?,cheesecake,,,VQAv2-val2014
+131539,131539000,/content/outputs/vqav2_selected_images/COCO_val2014_000000131539.jpg,Are they doing the same sport?,yes,,,VQAv2-val2014
+472,472000,/content/outputs/vqav2_selected_images/COCO_val2014_000000000472.jpg,Is that an airplane in the image?,yes,,,VQAv2-val2014
+262617,262617000,/content/outputs/vqav2_selected_images/COCO_val2014_000000262617.jpg,What color are the checkers on the wall?,red and white,,,VQAv2-val2014
+474,474000,/content/outputs/vqav2_selected_images/COCO_val2014_000000000474.jpg,What is on the boy's hand?,glove,,,VQAv2-val2014
+393692,393692000,/content/outputs/vqav2_selected_images/COCO_val2014_000000393692.jpg,What is the table made of?,wood,,,VQAv2-val2014
+262626,262626000,/content/outputs/vqav2_selected_images/COCO_val2014_000000262626.jpg,Does the kitty think it's going to rain?,no,,,VQAv2-val2014
+131556,131556000,/content/outputs/vqav2_selected_images/COCO_val2014_000000131556.jpg,Is the skier wearing goggles?,yes,,,VQAv2-val2014
+131557,131557000,/content/outputs/vqav2_selected_images/COCO_val2014_000000131557.jpg,Does it look like a piece has been taken from the plate yet?,no,,,VQAv2-val2014
+486,486000,/content/outputs/vqav2_selected_images/COCO_val2014_000000000486.jpg,Are there bicycles?,no,,,VQAv2-val2014
+524775,524775000,/content/outputs/vqav2_selected_images/COCO_val2014_000000524775.jpg,According to the sign what type of bus is this?,tour bus,,,VQAv2-val2014
+488,488000,/content/outputs/vqav2_selected_images/COCO_val2014_000000000488.jpg,Is the battery going to bunt?,yes,,,VQAv2-val2014
+393710,393710000,/content/outputs/vqav2_selected_images/COCO_val2014_000000393710.jpg,Are there other people in the picture?,yes,,,VQAv2-val2014
+262642,262642000,/content/outputs/vqav2_selected_images/COCO_val2014_000000262642.jpg,Is this man standing on a crowded street?,no,,,VQAv2-val2014
+502,502000,/content/outputs/vqav2_selected_images/COCO_val2014_000000000502.jpg,Is this bear looking for its cubs?,no,,,VQAv2-val2014
+393720,393720000,/content/outputs/vqav2_selected_images/COCO_val2014_000000393720.jpg,What color is the picture?,black and white,,,VQAv2-val2014
+262651,262651000,/content/outputs/vqav2_selected_images/COCO_val2014_000000262651.jpg,What is the identification number of the vessel?,l3005,,,VQAv2-val2014
+131581,131581000,/content/outputs/vqav2_selected_images/COCO_val2014_000000131581.jpg,Is there any people riding the bikes?,yes,,,VQAv2-val2014
+262654,262654000,/content/outputs/vqav2_selected_images/COCO_val2014_000000262654.jpg,Is there anything healthy on the plate?,yes,,,VQAv2-val2014
+524799,524799000,/content/outputs/vqav2_selected_images/COCO_val2014_000000524799.jpg,How old is the child?,5,,,VQAv2-val2014
+262658,262658000,/content/outputs/vqav2_selected_images/COCO_val2014_000000262658.jpg,How many people are seated?,2,,,VQAv2-val2014
+520,520000,/content/outputs/vqav2_selected_images/COCO_val2014_000000000520.jpg,What is traveling under the bridge archway?,water,,,VQAv2-val2014
+131593,131593000,/content/outputs/vqav2_selected_images/COCO_val2014_000000131593.jpg,What ethnicity do you think the girl is?,asian,,,VQAv2-val2014
+131597,131597000,/content/outputs/vqav2_selected_images/COCO_val2014_000000131597.jpg,How many bikes are there?,3,,,VQAv2-val2014
+393743,393743000,/content/outputs/vqav2_selected_images/COCO_val2014_000000393743.jpg,Why don. t her shoes match?,they do,,,VQAv2-val2014
+262672,262672000,/content/outputs/vqav2_selected_images/COCO_val2014_000000262672.jpg,Is this woman's legs stuck?,no,,,VQAv2-val2014
+262677,262677000,/content/outputs/vqav2_selected_images/COCO_val2014_000000262677.jpg,What is hanging from the fire hydrant?,chain,,,VQAv2-val2014
+524822,524822000,/content/outputs/vqav2_selected_images/COCO_val2014_000000524822.jpg,How many people live in this house?,2,,,VQAv2-val2014
+536,536000,/content/outputs/vqav2_selected_images/COCO_val2014_000000000536.jpg,What room of the house is this?,living room,,,VQAv2-val2014
+262682,262682000,/content/outputs/vqav2_selected_images/COCO_val2014_000000262682.jpg,Is the counter empty?,no,,,VQAv2-val2014
+131611,131611000,/content/outputs/vqav2_selected_images/COCO_val2014_000000131611.jpg,What is the elephant's trunk pointing at?,ground,,,VQAv2-val2014
+131612,131612000,/content/outputs/vqav2_selected_images/COCO_val2014_000000131612.jpg,What is the man doing with the horse?,riding,,,VQAv2-val2014
+262686,262686000,/content/outputs/vqav2_selected_images/COCO_val2014_000000262686.jpg,Are they going on a trip together?,no,,,VQAv2-val2014
+544,544000,/content/outputs/vqav2_selected_images/COCO_val2014_000000000544.jpg,How many people are on the field?,3,,,VQAv2-val2014
+131617,131617000,/content/outputs/vqav2_selected_images/COCO_val2014_000000131617.jpg,What is the girl in front doing?,brushing her teeth,,,VQAv2-val2014
+327771,327771000,/content/outputs/vqav2_selected_images/COCO_val2014_000000327771.jpg,How many pillows are on the bed?,4,,,VQAv2-val2014
+393768,393768000,/content/outputs/vqav2_selected_images/COCO_val2014_000000393768.jpg,How many clocks?,2,,,VQAv2-val2014
+131627,131627000,/content/outputs/vqav2_selected_images/COCO_val2014_000000131627.jpg,What kind of vehicle can be seen?,bus,,,VQAv2-val2014
+524844,524844000,/content/outputs/vqav2_selected_images/COCO_val2014_000000524844.jpg,Is the skating in the night?,no,,,VQAv2-val2014
+262703,262703000,/content/outputs/vqav2_selected_images/COCO_val2014_000000262703.jpg,What has happened?,fell,,,VQAv2-val2014
+393777,393777000,/content/outputs/vqav2_selected_images/COCO_val2014_000000393777.jpg,Is a children's show on TV?,no,,,VQAv2-val2014
+524850,524850000,/content/outputs/vqav2_selected_images/COCO_val2014_000000524850.jpg,Are the people getting on the bus or off the bus?,on,,,VQAv2-val2014
+564,564000,/content/outputs/vqav2_selected_images/COCO_val2014_000000000564.jpg,Is the man running?,yes,,,VQAv2-val2014
+569,569000,/content/outputs/vqav2_selected_images/COCO_val2014_000000000569.jpg,Is this a color photograph?,yes,,,VQAv2-val2014
+445200,445200000,/content/outputs/vqav2_selected_images/COCO_val2014_000000445200.jpg,What fruit is on the napkin?,none,,,VQAv2-val2014
+153013,153013000,/content/outputs/vqav2_selected_images/COCO_val2014_000000153013.jpg,Is that a frog?,yes,,,VQAv2-val2014
+393794,393794000,/content/outputs/vqav2_selected_images/COCO_val2014_000000393794.jpg,Is the flower alive?,no,,,VQAv2-val2014
+139684,139684000,/content/outputs/vqav2_selected_images/COCO_val2014_000000139684.jpg,What color is the wall?,yellow,,,VQAv2-val2014
+393804,393804000,/content/outputs/vqav2_selected_images/COCO_val2014_000000393804.jpg,What is the utensil on the plate?,fork,,,VQAv2-val2014
+131661,131661000,/content/outputs/vqav2_selected_images/COCO_val2014_000000131661.jpg,Are there lights on in this photo?,yes,,,VQAv2-val2014
+590,590000,/content/outputs/vqav2_selected_images/COCO_val2014_000000000590.jpg,What kind of room would you call the one pictured here?,bathroom,,,VQAv2-val2014
+262736,262736000,/content/outputs/vqav2_selected_images/COCO_val2014_000000262736.jpg,How many dogs are there?,1,,,VQAv2-val2014
+393809,393809000,/content/outputs/vqav2_selected_images/COCO_val2014_000000393809.jpg,Where is the frisbee?,in air,,,VQAv2-val2014
+262738,262738000,/content/outputs/vqav2_selected_images/COCO_val2014_000000262738.jpg,What is this person on?,floor,,,VQAv2-val2014
+393811,393811000,/content/outputs/vqav2_selected_images/COCO_val2014_000000393811.jpg,What color is the duck?,brown,,,VQAv2-val2014
+393814,393814000,/content/outputs/vqav2_selected_images/COCO_val2014_000000393814.jpg,What food is not is a bowl?,bread,,,VQAv2-val2014
+524887,524887000,/content/outputs/vqav2_selected_images/COCO_val2014_000000524887.jpg,Is the picture blurry?,no,,,VQAv2-val2014
+524889,524889000,/content/outputs/vqav2_selected_images/COCO_val2014_000000524889.jpg,What season is it?,fall,,,VQAv2-val2014
+262746,262746000,/content/outputs/vqav2_selected_images/COCO_val2014_000000262746.jpg,How many trees are in the picture?,25,,,VQAv2-val2014
+262758,262758000,/content/outputs/vqav2_selected_images/COCO_val2014_000000262758.jpg,What color is the cat?,orange,,,VQAv2-val2014
+393836,393836000,/content/outputs/vqav2_selected_images/COCO_val2014_000000393836.jpg,What color are the pillows?,white,,,VQAv2-val2014
+437010,437010000,/content/outputs/vqav2_selected_images/COCO_val2014_000000437010.jpg,What do the girls eat?,nothing,,,VQAv2-val2014
+393838,393838000,/content/outputs/vqav2_selected_images/COCO_val2014_000000393838.jpg,Is there onion?,yes,,,VQAv2-val2014
+623,623000,/content/outputs/vqav2_selected_images/COCO_val2014_000000000623.jpg,What is the color of the bears apron?,pink,,,VQAv2-val2014
+393840,393840000,/content/outputs/vqav2_selected_images/COCO_val2014_000000393840.jpg,Is the boat moving away or toward the scene?,away,,,VQAv2-val2014
+187695,187695000,/content/outputs/vqav2_selected_images/COCO_val2014_000000187695.jpg,What condiments are on the food?,mustard,,,VQAv2-val2014
+626,626000,/content/outputs/vqav2_selected_images/COCO_val2014_000000000626.jpg,Is there a balcony under the clock?,yes,,,VQAv2-val2014
+632,632000,/content/outputs/vqav2_selected_images/COCO_val2014_000000000632.jpg,What is hanging on the wall?,picture,,,VQAv2-val2014
+636,636000,/content/outputs/vqav2_selected_images/COCO_val2014_000000000636.jpg,What is the reflection of?,outside,,,VQAv2-val2014
+641,641000,/content/outputs/vqav2_selected_images/COCO_val2014_000000000641.jpg,How many buses?,1,,,VQAv2-val2014
+393858,393858000,/content/outputs/vqav2_selected_images/COCO_val2014_000000393858.jpg,How many propellers on the plane?,4,,,VQAv2-val2014
+87489,87489000,/content/outputs/vqav2_selected_images/COCO_val2014_000000087489.jpg,Is this a fire truck?,no,,,VQAv2-val2014
+393864,393864000,/content/outputs/vqav2_selected_images/COCO_val2014_000000393864.jpg,How many slices of pizza are on the plate?,3,,,VQAv2-val2014
+131725,131725000,/content/outputs/vqav2_selected_images/COCO_val2014_000000131725.jpg,What color are the plates?,white,,,VQAv2-val2014
+262800,262800000,/content/outputs/vqav2_selected_images/COCO_val2014_000000262800.jpg,Is the plane gray?,no,,,VQAv2-val2014
+393874,393874000,/content/outputs/vqav2_selected_images/COCO_val2014_000000393874.jpg,Is the man a computer expert?,no,,,VQAv2-val2014
+661,661000,/content/outputs/vqav2_selected_images/COCO_val2014_000000000661.jpg,What is on the burger bun?,chicken,,,VQAv2-val2014
+524954,524954000,/content/outputs/vqav2_selected_images/COCO_val2014_000000524954.jpg,How many urinals are there?,4,,,VQAv2-val2014
+524957,524957000,/content/outputs/vqav2_selected_images/COCO_val2014_000000524957.jpg,What is walking by the man?,horse,,,VQAv2-val2014
+131743,131743000,/content/outputs/vqav2_selected_images/COCO_val2014_000000131743.jpg,Does a woman have her hand in her pocket?,no,,,VQAv2-val2014
+524962,524962000,/content/outputs/vqav2_selected_images/COCO_val2014_000000524962.jpg,Where is the skateboard?,under rider,,,VQAv2-val2014
+675,675000,/content/outputs/vqav2_selected_images/COCO_val2014_000000000675.jpg,What is the cat doing?,drinking,,,VQAv2-val2014
+524977,524977000,/content/outputs/vqav2_selected_images/COCO_val2014_000000524977.jpg,How many drawers do you see?,4,,,VQAv2-val2014
+524979,524979000,/content/outputs/vqav2_selected_images/COCO_val2014_000000524979.jpg,Who has spectacles?,boy,,,VQAv2-val2014
+692,692000,/content/outputs/vqav2_selected_images/COCO_val2014_000000000692.jpg,Is the baby wearing stripes?,yes,,,VQAv2-val2014
+693,693000,/content/outputs/vqav2_selected_images/COCO_val2014_000000000693.jpg,How old is this girl?,3,,,VQAv2-val2014
+699,699000,/content/outputs/vqav2_selected_images/COCO_val2014_000000000699.jpg,Are there any people?,no,,,VQAv2-val2014
+384101,384101000,/content/outputs/vqav2_selected_images/COCO_val2014_000000384101.jpg,What is kite tangled in?,power lines,,,VQAv2-val2014
+524992,524992000,/content/outputs/vqav2_selected_images/COCO_val2014_000000524992.jpg,Who owns the truck?,skelmersdale,,,VQAv2-val2014
+711,711000,/content/outputs/vqav2_selected_images/COCO_val2014_000000000711.jpg,What pattern is repeated on the linens?,triangles,,,VQAv2-val2014
+393928,393928000,/content/outputs/vqav2_selected_images/COCO_val2014_000000393928.jpg,Are the sheep looking for food?,yes,,,VQAv2-val2014
+715,715000,/content/outputs/vqav2_selected_images/COCO_val2014_000000000715.jpg,How many bananas are on display next to the oranges?,17,,,VQAv2-val2014
+724,724000,/content/outputs/vqav2_selected_images/COCO_val2014_000000000724.jpg,Are there clouds?,yes,,,VQAv2-val2014
+393942,393942000,/content/outputs/vqav2_selected_images/COCO_val2014_000000393942.jpg,What does the sign say?,railroad crossing,,,VQAv2-val2014
+131800,131800000,/content/outputs/vqav2_selected_images/COCO_val2014_000000131800.jpg,What is on top of the hot dog?,onions,,,VQAv2-val2014
+262873,262873000,/content/outputs/vqav2_selected_images/COCO_val2014_000000262873.jpg,What color is the man's shirt?,black,,,VQAv2-val2014
+730,730000,/content/outputs/vqav2_selected_images/COCO_val2014_000000000730.jpg,What company operates this trolley?,polperro tram co,,,VQAv2-val2014
+349647,349647000,/content/outputs/vqav2_selected_images/COCO_val2014_000000349647.jpg,Are these people having a salad along with their entree?,yes,,,VQAv2-val2014
+131804,131804000,/content/outputs/vqav2_selected_images/COCO_val2014_000000131804.jpg,Is the man wearing socks?,no,,,VQAv2-val2014
+525021,525021000,/content/outputs/vqav2_selected_images/COCO_val2014_000000525021.jpg,Is there a windshield on the motorbike?,yes,,,VQAv2-val2014
+525024,525024000,/content/outputs/vqav2_selected_images/COCO_val2014_000000525024.jpg,Is it daytime?,yes,,,VQAv2-val2014
+131815,131815000,/content/outputs/vqav2_selected_images/COCO_val2014_000000131815.jpg,Is there an outlet on the wall?,yes,,,VQAv2-val2014
+262895,262895000,/content/outputs/vqav2_selected_images/COCO_val2014_000000262895.jpg,Is part of the man's face missing?,no,,,VQAv2-val2014
+262896,262896000,/content/outputs/vqav2_selected_images/COCO_val2014_000000262896.jpg,Is there any lemonade packets here?,no,,,VQAv2-val2014
+43816,43816000,/content/outputs/vqav2_selected_images/COCO_val2014_000000043816.jpg,Has the ball left the pitcher's hand?,yes,,,VQAv2-val2014
+393971,393971000,/content/outputs/vqav2_selected_images/COCO_val2014_000000393971.jpg,What color is the keyboard?,black,,,VQAv2-val2014
+262900,262900000,/content/outputs/vqav2_selected_images/COCO_val2014_000000262900.jpg,What color are the giraffes?,brown and white,,,VQAv2-val2014
+757,757000,/content/outputs/vqav2_selected_images/COCO_val2014_000000000757.jpg,How many elephants are pictured in this photo?,3,,,VQAv2-val2014
+761,761000,/content/outputs/vqav2_selected_images/COCO_val2014_000000000761.jpg,Are the men construction workers?,no,,,VQAv2-val2014
+525050,525050000,/content/outputs/vqav2_selected_images/COCO_val2014_000000525050.jpg,What is this road?,prairie st,,,VQAv2-val2014
+393979,393979000,/content/outputs/vqav2_selected_images/COCO_val2014_000000393979.jpg,What is the pattern of the skin of the animals you see?,stripes,,,VQAv2-val2014
+764,764000,/content/outputs/vqav2_selected_images/COCO_val2014_000000000764.jpg,What is around the woman's neck?,scarf,,,VQAv2-val2014
+393982,393982000,/content/outputs/vqav2_selected_images/COCO_val2014_000000393982.jpg,Can a normal car park here?,no,,,VQAv2-val2014
+393984,393984000,/content/outputs/vqav2_selected_images/COCO_val2014_000000393984.jpg,What is difficult for the woman about this situation?,watching baby,,,VQAv2-val2014
+131841,131841000,/content/outputs/vqav2_selected_images/COCO_val2014_000000131841.jpg,What is the shape of the plate?,oval,,,VQAv2-val2014
+525058,525058000,/content/outputs/vqav2_selected_images/COCO_val2014_000000525058.jpg,Where is the blonde hair?,nowhere,,,VQAv2-val2014
+772,772000,/content/outputs/vqav2_selected_images/COCO_val2014_000000000772.jpg,What is the wire structure in the background?,fence,,,VQAv2-val2014
+775,775000,/content/outputs/vqav2_selected_images/COCO_val2014_000000000775.jpg,Is the picture black and white?,no,,,VQAv2-val2014
+776,776000,/content/outputs/vqav2_selected_images/COCO_val2014_000000000776.jpg,What number of these teddy bears are brown?,3,,,VQAv2-val2014
+393995,393995000,/content/outputs/vqav2_selected_images/COCO_val2014_000000393995.jpg,What is the cat sitting in?,window,,,VQAv2-val2014
+131856,131856000,/content/outputs/vqav2_selected_images/COCO_val2014_000000131856.jpg,Is it a cloudy day?,no,,,VQAv2-val2014
+785,785000,/content/outputs/vqav2_selected_images/COCO_val2014_000000000785.jpg,Are the goggles covering her eyes?,yes,,,VQAv2-val2014
+394002,394002000,/content/outputs/vqav2_selected_images/COCO_val2014_000000394002.jpg,Have the bikes been washed lately?,yes,,,VQAv2-val2014
+131203,131203000,/content/outputs/vqav2_selected_images/COCO_val2014_000000131203.jpg,What is on the display of the laptop?,facebook,,,VQAv2-val2014
+525077,525077000,/content/outputs/vqav2_selected_images/COCO_val2014_000000525077.jpg,Where is the logo B located?,tail,,,VQAv2-val2014
+394009,394009000,/content/outputs/vqav2_selected_images/COCO_val2014_000000394009.jpg,Is the toilet seat up or down?,up,,,VQAv2-val2014
+267112,267112000,/content/outputs/vqav2_selected_images/COCO_val2014_000000267112.jpg,What time of the day is it?,sunset,,,VQAv2-val2014
+525083,525083000,/content/outputs/vqav2_selected_images/COCO_val2014_000000525083.jpg,Are there people in this room?,no,,,VQAv2-val2014
+262940,262940000,/content/outputs/vqav2_selected_images/COCO_val2014_000000262940.jpg,Where is this?,airport,,,VQAv2-val2014
+131869,131869000,/content/outputs/vqav2_selected_images/COCO_val2014_000000131869.jpg,What is the court's surface made of?,clay,,,VQAv2-val2014
+525087,525087000,/content/outputs/vqav2_selected_images/COCO_val2014_000000525087.jpg,Are there two people walking the horse?,no,,,VQAv2-val2014
+802,802000,/content/outputs/vqav2_selected_images/COCO_val2014_000000000802.jpg,What color is the refrigerator?,white,,,VQAv2-val2014
+810,810000,/content/outputs/vqav2_selected_images/COCO_val2014_000000000810.jpg,What color is the table top?,green,,,VQAv2-val2014
+371506,371506000,/content/outputs/vqav2_selected_images/COCO_val2014_000000371506.jpg,Is there a piece of broccoli on a chair?,no,,,VQAv2-val2014
+394033,394033000,/content/outputs/vqav2_selected_images/COCO_val2014_000000394033.jpg,Is the man wearing a scarf?,yes,,,VQAv2-val2014
+525106,525106000,/content/outputs/vqav2_selected_images/COCO_val2014_000000525106.jpg,What color is the man's pants?,red,,,VQAv2-val2014
+131895,131895000,/content/outputs/vqav2_selected_images/COCO_val2014_000000131895.jpg,Is the zebra asleep?,no,,,VQAv2-val2014
+827,827000,/content/outputs/vqav2_selected_images/COCO_val2014_000000000827.jpg,What color is the zebra?,black and white,,,VQAv2-val2014
+525118,525118000,/content/outputs/vqav2_selected_images/COCO_val2014_000000525118.jpg,Are these home grown bananas?,yes,,,VQAv2-val2014
+525119,525119000,/content/outputs/vqav2_selected_images/COCO_val2014_000000525119.jpg,What type of food is on the plate?,hot dog,,,VQAv2-val2014
+394050,394050000,/content/outputs/vqav2_selected_images/COCO_val2014_000000394050.jpg,What sport does this kid like?,frisbee,,,VQAv2-val2014
+836,836000,/content/outputs/vqav2_selected_images/COCO_val2014_000000000836.jpg,What sport is the man participating in?,snowboarding,,,VQAv2-val2014
+262985,262985000,/content/outputs/vqav2_selected_images/COCO_val2014_000000262985.jpg,Are there flags in the picture?,yes,,,VQAv2-val2014
+262986,262986000,/content/outputs/vqav2_selected_images/COCO_val2014_000000262986.jpg,Is there moss on the rocks?,yes,,,VQAv2-val2014
+262987,262987000,/content/outputs/vqav2_selected_images/COCO_val2014_000000262987.jpg,Is that a yield to chicken sign?,no,,,VQAv2-val2014
+131919,131919000,/content/outputs/vqav2_selected_images/COCO_val2014_000000131919.jpg,Is the woman wearing a backpack or shoulder bag?,shoulder bag,,,VQAv2-val2014
+131920,131920000,/content/outputs/vqav2_selected_images/COCO_val2014_000000131920.jpg,Is the anything in the blender?,yes,,,VQAv2-val2014
+262993,262993000,/content/outputs/vqav2_selected_images/COCO_val2014_000000262993.jpg,What animal is that?,cow,,,VQAv2-val2014
+524431,524431000,/content/outputs/vqav2_selected_images/COCO_val2014_000000524431.jpg,What is the horse pulling?,hay,,,VQAv2-val2014
+394079,394079000,/content/outputs/vqav2_selected_images/COCO_val2014_000000394079.jpg,Is this a healthy dish?,no,,,VQAv2-val2014
+131938,131938000,/content/outputs/vqav2_selected_images/COCO_val2014_000000131938.jpg,What is the cat out of?,tie,,,VQAv2-val2014
+263011,263011000,/content/outputs/vqav2_selected_images/COCO_val2014_000000263011.jpg,What type of buses are these?,double decker,,,VQAv2-val2014
+263014,263014000,/content/outputs/vqav2_selected_images/COCO_val2014_000000263014.jpg,What color are the zebras?,black and white,,,VQAv2-val2014
+872,872000,/content/outputs/vqav2_selected_images/COCO_val2014_000000000872.jpg,Is this a pro game?,no,,,VQAv2-val2014
+873,873000,/content/outputs/vqav2_selected_images/COCO_val2014_000000000873.jpg,Is this a hospital?,no,,,VQAv2-val2014
+525162,525162000,/content/outputs/vqav2_selected_images/COCO_val2014_000000525162.jpg,Could this sport be considered dangerous?,yes,,,VQAv2-val2014
+525170,525170000,/content/outputs/vqav2_selected_images/COCO_val2014_000000525170.jpg,What is the woman doing?,eating,,,VQAv2-val2014
+885,885000,/content/outputs/vqav2_selected_images/COCO_val2014_000000000885.jpg,What shot is this person about to hit?,tennis ball,,,VQAv2-val2014
+131965,131965000,/content/outputs/vqav2_selected_images/COCO_val2014_000000131965.jpg,What color is the snow?,white,,,VQAv2-val2014
+525183,525183000,/content/outputs/vqav2_selected_images/COCO_val2014_000000525183.jpg,What color is the cow?,brown,,,VQAv2-val2014
+525184,525184000,/content/outputs/vqav2_selected_images/COCO_val2014_000000525184.jpg,What animal is she cuddling?,bear,,,VQAv2-val2014
+131969,131969000,/content/outputs/vqav2_selected_images/COCO_val2014_000000131969.jpg,What colors are the hydrant?,blue and yellow,,,VQAv2-val2014
+196759,196759000,/content/outputs/vqav2_selected_images/COCO_val2014_000000196759.jpg,What brand of chips is on the van?,lays,,,VQAv2-val2014
+263052,263052000,/content/outputs/vqav2_selected_images/COCO_val2014_000000263052.jpg,Is he in danger of drowning?,no,,,VQAv2-val2014
+525202,525202000,/content/outputs/vqav2_selected_images/COCO_val2014_000000525202.jpg,Has anyone eaten a slice of this pizza yet?,no,,,VQAv2-val2014
+394131,394131000,/content/outputs/vqav2_selected_images/COCO_val2014_000000394131.jpg,Is the plane getting ready to take off?,yes,,,VQAv2-val2014
+394132,394132000,/content/outputs/vqav2_selected_images/COCO_val2014_000000394132.jpg,How many red ties are around the teddy bears necks?,0,,,VQAv2-val2014
+394133,394133000,/content/outputs/vqav2_selected_images/COCO_val2014_000000394133.jpg,What color is the carpet?,brown,,,VQAv2-val2014
+525208,525208000,/content/outputs/vqav2_selected_images/COCO_val2014_000000525208.jpg,Is this a night or daytime scene?,night,,,VQAv2-val2014
+525211,525211000,/content/outputs/vqav2_selected_images/COCO_val2014_000000525211.jpg,What food is this?,donut,,,VQAv2-val2014
+263068,263068000,/content/outputs/vqav2_selected_images/COCO_val2014_000000263068.jpg,Where is the boy standing?,platform,,,VQAv2-val2014
+132001,132001000,/content/outputs/vqav2_selected_images/COCO_val2014_000000132001.jpg,How is this keyboard unlike a typical keyboard?,it's not,,,VQAv2-val2014
+223468,223468000,/content/outputs/vqav2_selected_images/COCO_val2014_000000223468.jpg,What activities can be held in the building?,classes,,,VQAv2-val2014
+240455,240455000,/content/outputs/vqav2_selected_images/COCO_val2014_000000240455.jpg,Is the woman standing upright?,no,,,VQAv2-val2014
+394157,394157000,/content/outputs/vqav2_selected_images/COCO_val2014_000000394157.jpg,What color is the cat?,white,,,VQAv2-val2014
+132024,132024000,/content/outputs/vqav2_selected_images/COCO_val2014_000000132024.jpg,Is it snowing?,no,,,VQAv2-val2014
+546292,546292000,/content/outputs/vqav2_selected_images/COCO_val2014_000000546292.jpg,What time is this?,4:05,,,VQAv2-val2014
+482719,482719000,/content/outputs/vqav2_selected_images/COCO_val2014_000000482719.jpg,How many bananas are in the bowl?,2,,,VQAv2-val2014
+525247,525247000,/content/outputs/vqav2_selected_images/COCO_val2014_000000525247.jpg,Is there a mouse in the photo?,no,,,VQAv2-val2014
+962,962000,/content/outputs/vqav2_selected_images/COCO_val2014_000000000962.jpg,Is this a professional match?,yes,,,VQAv2-val2014
+132037,132037000,/content/outputs/vqav2_selected_images/COCO_val2014_000000132037.jpg,What type of building is this?,clock tower,,,VQAv2-val2014
+969,969000,/content/outputs/vqav2_selected_images/COCO_val2014_000000000969.jpg,What is the man catching?,ball,,,VQAv2-val2014
+132042,132042000,/content/outputs/vqav2_selected_images/COCO_val2014_000000132042.jpg,How old does the man look?,20,,,VQAv2-val2014
+974,974000,/content/outputs/vqav2_selected_images/COCO_val2014_000000000974.jpg,Are elephants are taking bath inside water or playing?,playing,,,VQAv2-val2014
+263120,263120000,/content/outputs/vqav2_selected_images/COCO_val2014_000000263120.jpg,Would the animals drink from this water source?,yes,,,VQAv2-val2014
+248810,248810000,/content/outputs/vqav2_selected_images/COCO_val2014_000000248810.jpg,Are there any other animals in this picture?,yes,,,VQAv2-val2014
+394199,394199000,/content/outputs/vqav2_selected_images/COCO_val2014_000000394199.jpg,What brand motorcycle is she standing by?,honda,,,VQAv2-val2014
+525272,525272000,/content/outputs/vqav2_selected_images/COCO_val2014_000000525272.jpg,Has this pizza been baked yet?,no,,,VQAv2-val2014
+985,985000,/content/outputs/vqav2_selected_images/COCO_val2014_000000000985.jpg,How many girls are on the advertisement?,7,,,VQAv2-val2014
+132059,132059000,/content/outputs/vqav2_selected_images/COCO_val2014_000000132059.jpg,What is in the package?,butter,,,VQAv2-val2014
+394206,394206000,/content/outputs/vqav2_selected_images/COCO_val2014_000000394206.jpg,Is this photo inside or outside?,outside,,,VQAv2-val2014
+263136,263136000,/content/outputs/vqav2_selected_images/COCO_val2014_000000263136.jpg,What color is the horse?,white,,,VQAv2-val2014
+132067,132067000,/content/outputs/vqav2_selected_images/COCO_val2014_000000132067.jpg,How many feet?,2,,,VQAv2-val2014
+525286,525286000,/content/outputs/vqav2_selected_images/COCO_val2014_000000525286.jpg,Is the paint on the wall new or chipped?,chipped,,,VQAv2-val2014
+999,999000,/content/outputs/vqav2_selected_images/COCO_val2014_000000000999.jpg,What color is the man's shirt to the right?,orange,,,VQAv2-val2014
+1000,1000000,/content/outputs/vqav2_selected_images/COCO_val2014_000000001000.jpg,What are they preparing to do?,play tennis,,,VQAv2-val2014
+263146,263146000,/content/outputs/vqav2_selected_images/COCO_val2014_000000263146.jpg,What is unusual about this photo?,dog on motorcycle,,,VQAv2-val2014
+525297,525297000,/content/outputs/vqav2_selected_images/COCO_val2014_000000525297.jpg,What hand is she holding the phone with?,right,,,VQAv2-val2014
+132084,132084000,/content/outputs/vqav2_selected_images/COCO_val2014_000000132084.jpg,What may cross the road?,kangaroo,,,VQAv2-val2014
+414663,414663000,/content/outputs/vqav2_selected_images/COCO_val2014_000000414663.jpg,Is it A.M.?,yes,,,VQAv2-val2014
+263163,263163000,/content/outputs/vqav2_selected_images/COCO_val2014_000000263163.jpg,What does it say on the wall?,no smoking area,,,VQAv2-val2014
+394240,394240000,/content/outputs/vqav2_selected_images/COCO_val2014_000000394240.jpg,Is there an open black umbrella?,yes,,,VQAv2-val2014
+1029,1029000,/content/outputs/vqav2_selected_images/COCO_val2014_000000001029.jpg,What color is the sky?,gray,,,VQAv2-val2014
+394246,394246000,/content/outputs/vqav2_selected_images/COCO_val2014_000000394246.jpg,Is the man standing still?,no,,,VQAv2-val2014
+349697,349697000,/content/outputs/vqav2_selected_images/COCO_val2014_000000349697.jpg,How many people is there?,2,,,VQAv2-val2014
+263177,263177000,/content/outputs/vqav2_selected_images/COCO_val2014_000000263177.jpg,Is the ad for surviving disaster a movie?,yes,,,VQAv2-val2014
+263178,263178000,/content/outputs/vqav2_selected_images/COCO_val2014_000000263178.jpg,What color is the skin of this fruit?,yellow,,,VQAv2-val2014
+394251,394251000,/content/outputs/vqav2_selected_images/COCO_val2014_000000394251.jpg,How many trucks are there?,4,,,VQAv2-val2014
+394259,394259000,/content/outputs/vqav2_selected_images/COCO_val2014_000000394259.jpg,How many handles are on the pan?,2,,,VQAv2-val2014
+132116,132116000,/content/outputs/vqav2_selected_images/COCO_val2014_000000132116.jpg,Is this food healthy?,yes,,,VQAv2-val2014
+132121,132121000,/content/outputs/vqav2_selected_images/COCO_val2014_000000132121.jpg,What room of the house is this?,bedroom,,,VQAv2-val2014
+109992,109992000,/content/outputs/vqav2_selected_images/COCO_val2014_000000109992.jpg,Is it Spring time?,no,,,VQAv2-val2014
+525344,525344000,/content/outputs/vqav2_selected_images/COCO_val2014_000000525344.jpg,What color vest is the man wearing?,orange,,,VQAv2-val2014
+263202,263202000,/content/outputs/vqav2_selected_images/COCO_val2014_000000263202.jpg,What are the letters next to the woman's thumb?,lg,,,VQAv2-val2014
+394275,394275000,/content/outputs/vqav2_selected_images/COCO_val2014_000000394275.jpg,What color is this bus?,green,,,VQAv2-val2014
+132132,132132000,/content/outputs/vqav2_selected_images/COCO_val2014_000000132132.jpg,How many men are shopping?,3,,,VQAv2-val2014
+153094,153094000,/content/outputs/vqav2_selected_images/COCO_val2014_000000153094.jpg,IS this Big Ben?,no,,,VQAv2-val2014
+1063,1063000,/content/outputs/vqav2_selected_images/COCO_val2014_000000001063.jpg,Is the giraffe taller than trees?,no,,,VQAv2-val2014
+132136,132136000,/content/outputs/vqav2_selected_images/COCO_val2014_000000132136.jpg,Which kite is higher?,left 1,,,VQAv2-val2014
+525354,525354000,/content/outputs/vqav2_selected_images/COCO_val2014_000000525354.jpg,Is this a color photo?,no,,,VQAv2-val2014
+263211,263211000,/content/outputs/vqav2_selected_images/COCO_val2014_000000263211.jpg,How many giraffes are there?,1,,,VQAv2-val2014
+132143,132143000,/content/outputs/vqav2_selected_images/COCO_val2014_000000132143.jpg,Are there lights on in the two buildings?,yes,,,VQAv2-val2014
+394288,394288000,/content/outputs/vqav2_selected_images/COCO_val2014_000000394288.jpg,What color is the cloth on the elephant's head?,red,,,VQAv2-val2014
+525361,525361000,/content/outputs/vqav2_selected_images/COCO_val2014_000000525361.jpg,What number is on the front of the train?,165026,,,VQAv2-val2014
+263223,263223000,/content/outputs/vqav2_selected_images/COCO_val2014_000000263223.jpg,Is this a boy or girl?,girl,,,VQAv2-val2014
+525369,525369000,/content/outputs/vqav2_selected_images/COCO_val2014_000000525369.jpg,Is the child looking wearing glasses?,no,,,VQAv2-val2014
+525371,525371000,/content/outputs/vqav2_selected_images/COCO_val2014_000000525371.jpg,What color is the traffic light?,green,,,VQAv2-val2014
+525373,525373000,/content/outputs/vqav2_selected_images/COCO_val2014_000000525373.jpg,Is this person male or female?,female,,,VQAv2-val2014
+525376,525376000,/content/outputs/vqav2_selected_images/COCO_val2014_000000525376.jpg,How many shoes do you see?,2,,,VQAv2-val2014
+1089,1089000,/content/outputs/vqav2_selected_images/COCO_val2014_000000001089.jpg,Would these person fit in to most hip hop scenes?,no,,,VQAv2-val2014
+525381,525381000,/content/outputs/vqav2_selected_images/COCO_val2014_000000525381.jpg,Can you see the ball?,no,,,VQAv2-val2014
+1103,1103000,/content/outputs/vqav2_selected_images/COCO_val2014_000000001103.jpg,Is it six or twelve birds?,6,,,VQAv2-val2014
+394320,394320000,/content/outputs/vqav2_selected_images/COCO_val2014_000000394320.jpg,What color hair does the woman on the left have?,blonde,,,VQAv2-val2014
+394322,394322000,/content/outputs/vqav2_selected_images/COCO_val2014_000000394322.jpg,Are they inside or outside?,inside,,,VQAv2-val2014
+263251,263251000,/content/outputs/vqav2_selected_images/COCO_val2014_000000263251.jpg,Where is the white ball?,on umbrella,,,VQAv2-val2014
+132182,132182000,/content/outputs/vqav2_selected_images/COCO_val2014_000000132182.jpg,Is this person ready for the ball?,yes,,,VQAv2-val2014
+394328,394328000,/content/outputs/vqav2_selected_images/COCO_val2014_000000394328.jpg,Where is the waste basket?,on left,,,VQAv2-val2014
+263258,263258000,/content/outputs/vqav2_selected_images/COCO_val2014_000000263258.jpg,Where are the people standing?,dugout,,,VQAv2-val2014
+132189,132189000,/content/outputs/vqav2_selected_images/COCO_val2014_000000132189.jpg,What number is on the bus?,4,,,VQAv2-val2014
+394334,394334000,/content/outputs/vqav2_selected_images/COCO_val2014_000000394334.jpg,How many pastries are on the left most tray on the middle shelf?,6,,,VQAv2-val2014
+263268,263268000,/content/outputs/vqav2_selected_images/COCO_val2014_000000263268.jpg,Why is there a hole in the white floor?,drain,,,VQAv2-val2014
+525420,525420000,/content/outputs/vqav2_selected_images/COCO_val2014_000000525420.jpg,Does this room need maintenance?,yes,,,VQAv2-val2014
+423396,423396000,/content/outputs/vqav2_selected_images/COCO_val2014_000000423396.jpg,What color is the clock?,brown,,,VQAv2-val2014
+394352,394352000,/content/outputs/vqav2_selected_images/COCO_val2014_000000394352.jpg,Which Zebra is off the road?,left,,,VQAv2-val2014
+1138,1138000,/content/outputs/vqav2_selected_images/COCO_val2014_000000001138.jpg,What are the rectangular white items in front of the windows?,blinds,,,VQAv2-val2014
+263288,263288000,/content/outputs/vqav2_selected_images/COCO_val2014_000000263288.jpg,What color are the scissor handles?,red,,,VQAv2-val2014
+1146,1146000,/content/outputs/vqav2_selected_images/COCO_val2014_000000001146.jpg,What color is the man's necktie?,green,,,VQAv2-val2014
+132219,132219000,/content/outputs/vqav2_selected_images/COCO_val2014_000000132219.jpg,Does the person have socks on?,yes,,,VQAv2-val2014
+263292,263292000,/content/outputs/vqav2_selected_images/COCO_val2014_000000263292.jpg,How long until midnight?,14 hours,,,VQAv2-val2014
+1149,1149000,/content/outputs/vqav2_selected_images/COCO_val2014_000000001149.jpg,Why are the men in suits so overweight?,superiors,,,VQAv2-val2014
+132223,132223000,/content/outputs/vqav2_selected_images/COCO_val2014_000000132223.jpg,What kind of screen is this?,projection,,,VQAv2-val2014
+1153,1153000,/content/outputs/vqav2_selected_images/COCO_val2014_000000001153.jpg,How many fruits are on this plate?,6,,,VQAv2-val2014
+263299,263299000,/content/outputs/vqav2_selected_images/COCO_val2014_000000263299.jpg,Is this train moving or still?,moving,,,VQAv2-val2014
+218646,218646000,/content/outputs/vqav2_selected_images/COCO_val2014_000000218646.jpg,Where are the animals?,cows,,,VQAv2-val2014
+1164,1164000,/content/outputs/vqav2_selected_images/COCO_val2014_000000001164.jpg,Is the elephant standing up?,no,,,VQAv2-val2014
+1171,1171000,/content/outputs/vqav2_selected_images/COCO_val2014_000000001171.jpg,Is this train engine old?,yes,,,VQAv2-val2014
+1176,1176000,/content/outputs/vqav2_selected_images/COCO_val2014_000000001176.jpg,What is the person riding?,skateboard,,,VQAv2-val2014
+263323,263323000,/content/outputs/vqav2_selected_images/COCO_val2014_000000263323.jpg,How many people are in the picture?,2,,,VQAv2-val2014
+1180,1180000,/content/outputs/vqav2_selected_images/COCO_val2014_000000001180.jpg,Why don't the women in the background get to cut the cake?,not their birthday,,,VQAv2-val2014
+132272,132272000,/content/outputs/vqav2_selected_images/COCO_val2014_000000132272.jpg,What sort of food is this man eating?,sandwich,,,VQAv2-val2014
+394418,394418000,/content/outputs/vqav2_selected_images/COCO_val2014_000000394418.jpg,What sport is the man playing?,tennis,,,VQAv2-val2014
+127451,127451000,/content/outputs/vqav2_selected_images/COCO_val2014_000000127451.jpg,Is the man at the right on a snowboard?,yes,,,VQAv2-val2014
+1205,1205000,/content/outputs/vqav2_selected_images/COCO_val2014_000000001205.jpg,What is the material of the walls?,bamboo,,,VQAv2-val2014
+263351,263351000,/content/outputs/vqav2_selected_images/COCO_val2014_000000263351.jpg,What is the woman eating?,nothing,,,VQAv2-val2014
+263355,263355000,/content/outputs/vqav2_selected_images/COCO_val2014_000000263355.jpg,Are the skiers in a competition?,yes,,,VQAv2-val2014
+263359,263359000,/content/outputs/vqav2_selected_images/COCO_val2014_000000263359.jpg,Is this picture in the tropics?,no,,,VQAv2-val2014
+132288,132288000,/content/outputs/vqav2_selected_images/COCO_val2014_000000132288.jpg,What is the boy doing?,skateboarding,,,VQAv2-val2014
+1228,1228000,/content/outputs/vqav2_selected_images/COCO_val2014_000000001228.jpg,Is this herd of zebras free to migrate?,no,,,VQAv2-val2014
+394449,394449000,/content/outputs/vqav2_selected_images/COCO_val2014_000000394449.jpg,What time is shown on the clock?,8:05,,,VQAv2-val2014
+263382,263382000,/content/outputs/vqav2_selected_images/COCO_val2014_000000263382.jpg,What's attached to the wall on the left side of the photo?,clock,,,VQAv2-val2014
+394458,394458000,/content/outputs/vqav2_selected_images/COCO_val2014_000000394458.jpg,Are these two elephants bonding?,yes,,,VQAv2-val2014
+1244,1244000,/content/outputs/vqav2_selected_images/COCO_val2014_000000001244.jpg,Which way is the wind blowing?,east,,,VQAv2-val2014
+132317,132317000,/content/outputs/vqav2_selected_images/COCO_val2014_000000132317.jpg,What is sitting on the laptop?,dragonfly,,,VQAv2-val2014
+263393,263393000,/content/outputs/vqav2_selected_images/COCO_val2014_000000263393.jpg,Is there a full setting of cutlery?,yes,,,VQAv2-val2014
+525542,525542000,/content/outputs/vqav2_selected_images/COCO_val2014_000000525542.jpg,How many bus tires can you count?,3,,,VQAv2-val2014
+132328,132328000,/content/outputs/vqav2_selected_images/COCO_val2014_000000132328.jpg,What does the red ribbon on the end of the kite do?,stabilizes,,,VQAv2-val2014
+132329,132329000,/content/outputs/vqav2_selected_images/COCO_val2014_000000132329.jpg,Is the fridge almost empty?,yes,,,VQAv2-val2014
+525546,525546000,/content/outputs/vqav2_selected_images/COCO_val2014_000000525546.jpg,What brand are her wristbands?,nike,,,VQAv2-val2014
+263403,263403000,/content/outputs/vqav2_selected_images/COCO_val2014_000000263403.jpg,Is this an advertisement?,yes,,,VQAv2-val2014
+394478,394478000,/content/outputs/vqav2_selected_images/COCO_val2014_000000394478.jpg,Where is the cat sitting?,table,,,VQAv2-val2014
+301326,301326000,/content/outputs/vqav2_selected_images/COCO_val2014_000000301326.jpg,How many animals are here?,3,,,VQAv2-val2014
+132336,132336000,/content/outputs/vqav2_selected_images/COCO_val2014_000000132336.jpg,What is the red vehicle in the center of the picture?,bus,,,VQAv2-val2014
+8771,8771000,/content/outputs/vqav2_selected_images/COCO_val2014_000000008771.jpg,Are there regular skis in the picture?,no,,,VQAv2-val2014
+263412,263412000,/content/outputs/vqav2_selected_images/COCO_val2014_000000263412.jpg,What time of year is it?,fall,,,VQAv2-val2014
+1270,1270000,/content/outputs/vqav2_selected_images/COCO_val2014_000000001270.jpg,Are the spectators bored?,yes,,,VQAv2-val2014
+525559,525559000,/content/outputs/vqav2_selected_images/COCO_val2014_000000525559.jpg,How many zebra are standing in the field?,2,,,VQAv2-val2014
+568191,568191000,/content/outputs/vqav2_selected_images/COCO_val2014_000000568191.jpg,What is the color of the water?,blue,,,VQAv2-val2014
+525568,525568000,/content/outputs/vqav2_selected_images/COCO_val2014_000000525568.jpg,Is the zebra in the wild?,yes,,,VQAv2-val2014
+263425,263425000,/content/outputs/vqav2_selected_images/COCO_val2014_000000263425.jpg,Are there three knobs on the grill?,no,,,VQAv2-val2014
+263428,263428000,/content/outputs/vqav2_selected_images/COCO_val2014_000000263428.jpg,Why is the man in green so much taller than everybody else?,standing on platform,,,VQAv2-val2014
+132362,132362000,/content/outputs/vqav2_selected_images/COCO_val2014_000000132362.jpg,What is the white thing on the white plate?,sour cream,,,VQAv2-val2014
+1292,1292000,/content/outputs/vqav2_selected_images/COCO_val2014_000000001292.jpg,Are her legs extended?,no,,,VQAv2-val2014
+394510,394510000,/content/outputs/vqav2_selected_images/COCO_val2014_000000394510.jpg,How many bike handles are in the picture?,2,,,VQAv2-val2014
+1296,1296000,/content/outputs/vqav2_selected_images/COCO_val2014_000000001296.jpg,How many pieces of jewelry do you see?,4,,,VQAv2-val2014
+525587,525587000,/content/outputs/vqav2_selected_images/COCO_val2014_000000525587.jpg,When was this truck made?,1950,,,VQAv2-val2014
+394517,394517000,/content/outputs/vqav2_selected_images/COCO_val2014_000000394517.jpg,Is the water turned on or off?,off,,,VQAv2-val2014
+132375,132375000,/content/outputs/vqav2_selected_images/COCO_val2014_000000132375.jpg,What type of flowers are those?,daisies,,,VQAv2-val2014
+525600,525600000,/content/outputs/vqav2_selected_images/COCO_val2014_000000525600.jpg,What species are the animals in this shot?,giraffe,,,VQAv2-val2014
+394533,394533000,/content/outputs/vqav2_selected_images/COCO_val2014_000000394533.jpg,Will be bust his head if he falls?,yes,,,VQAv2-val2014
+263463,263463000,/content/outputs/vqav2_selected_images/COCO_val2014_000000263463.jpg,How many doors does the car have?,4,,,VQAv2-val2014
+132393,132393000,/content/outputs/vqav2_selected_images/COCO_val2014_000000132393.jpg,What are the people standing on?,sidewalk,,,VQAv2-val2014
+327383,327383000,/content/outputs/vqav2_selected_images/COCO_val2014_000000327383.jpg,What does the bus in the back say?,vegan routes,,,VQAv2-val2014
+525616,525616000,/content/outputs/vqav2_selected_images/COCO_val2014_000000525616.jpg,Is there a dog in this picture?,yes,,,VQAv2-val2014
+263474,263474000,/content/outputs/vqav2_selected_images/COCO_val2014_000000263474.jpg,What is on top of the toilet seat with lots of colors?,cover,,,VQAv2-val2014
+525619,525619000,/content/outputs/vqav2_selected_images/COCO_val2014_000000525619.jpg,What color is the dog's leash?,black,,,VQAv2-val2014
+263477,263477000,/content/outputs/vqav2_selected_images/COCO_val2014_000000263477.jpg,What is the relationship between these two animals?,friends,,,VQAv2-val2014
+132408,132408000,/content/outputs/vqav2_selected_images/COCO_val2014_000000132408.jpg,How many horses are there?,3,,,VQAv2-val2014
+1340,1340000,/content/outputs/vqav2_selected_images/COCO_val2014_000000001340.jpg,What color is the vase on the table?,clear,,,VQAv2-val2014
+1342,1342000,/content/outputs/vqav2_selected_images/COCO_val2014_000000001342.jpg,How many books are shown?,1,,,VQAv2-val2014
+132415,132415000,/content/outputs/vqav2_selected_images/COCO_val2014_000000132415.jpg,What is being used to eat the pizza?,fork,,,VQAv2-val2014
+1347,1347000,/content/outputs/vqav2_selected_images/COCO_val2014_000000001347.jpg,Is there  cup of tea?,yes,,,VQAv2-val2014
+1353,1353000,/content/outputs/vqav2_selected_images/COCO_val2014_000000001353.jpg,What type of floor is in the picture?,wood,,,VQAv2-val2014
+525646,525646000,/content/outputs/vqav2_selected_images/COCO_val2014_000000525646.jpg,What is in the middle?,spinach,,,VQAv2-val2014
+174989,174989000,/content/outputs/vqav2_selected_images/COCO_val2014_000000174989.jpg,Is this a prom or wedding or other similar formal event?,yes,,,VQAv2-val2014
+263505,263505000,/content/outputs/vqav2_selected_images/COCO_val2014_000000263505.jpg,Does the man have facial hair?,yes,,,VQAv2-val2014
+1369,1369000,/content/outputs/vqav2_selected_images/COCO_val2014_000000001369.jpg,What is the person carrying?,surfboard,,,VQAv2-val2014
+1374,1374000,/content/outputs/vqav2_selected_images/COCO_val2014_000000001374.jpg,What are the numbers on the front of the train?,58872,,,VQAv2-val2014
+263520,263520000,/content/outputs/vqav2_selected_images/COCO_val2014_000000263520.jpg,Does this appear to be taken in a zoo?,no,,,VQAv2-val2014
+525665,525665000,/content/outputs/vqav2_selected_images/COCO_val2014_000000525665.jpg,What are animals eating?,nothing,,,VQAv2-val2014
+525666,525666000,/content/outputs/vqav2_selected_images/COCO_val2014_000000525666.jpg,Is there a ball in the water?,yes,,,VQAv2-val2014
+525667,525667000,/content/outputs/vqav2_selected_images/COCO_val2014_000000525667.jpg,How many people are sitting down?,0,,,VQAv2-val2014
+554340,554340000,/content/outputs/vqav2_selected_images/COCO_val2014_000000554340.jpg,What is the donut laying on?,road,,,VQAv2-val2014
+394608,394608000,/content/outputs/vqav2_selected_images/COCO_val2014_000000394608.jpg,Why might this man remind someone of Star Trek?,his wetsuit,,,VQAv2-val2014
+1393,1393000,/content/outputs/vqav2_selected_images/COCO_val2014_000000001393.jpg,Name the type of flower that is in the vase?,rose,,,VQAv2-val2014
+525682,525682000,/content/outputs/vqav2_selected_images/COCO_val2014_000000525682.jpg,What color is his shirt?,green,,,VQAv2-val2014
+394611,394611000,/content/outputs/vqav2_selected_images/COCO_val2014_000000394611.jpg,What is the giraffe looking at?,tree,,,VQAv2-val2014
+1398,1398000,/content/outputs/vqav2_selected_images/COCO_val2014_000000001398.jpg,What type of pants are those?,corduroy,,,VQAv2-val2014
+1404,1404000,/content/outputs/vqav2_selected_images/COCO_val2014_000000001404.jpg,Is the child dressed for warm weather?,yes,,,VQAv2-val2014
+525702,525702000,/content/outputs/vqav2_selected_images/COCO_val2014_000000525702.jpg,Is this an edible item?,no,,,VQAv2-val2014
+525705,525705000,/content/outputs/vqav2_selected_images/COCO_val2014_000000525705.jpg,What team is at bat?,mets,,,VQAv2-val2014
+394635,394635000,/content/outputs/vqav2_selected_images/COCO_val2014_000000394635.jpg,Who is controlling the train?,conductor,,,VQAv2-val2014
+65773,65773000,/content/outputs/vqav2_selected_images/COCO_val2014_000000065773.jpg,What is shining through the window?,sunlight,,,VQAv2-val2014
+1425,1425000,/content/outputs/vqav2_selected_images/COCO_val2014_000000001425.jpg,Is there color in this picture?,no,,,VQAv2-val2014
+132499,132499000,/content/outputs/vqav2_selected_images/COCO_val2014_000000132499.jpg,What is the building made out of?,brick,,,VQAv2-val2014
+437145,437145000,/content/outputs/vqav2_selected_images/COCO_val2014_000000437145.jpg,What color is the engine?,red,,,VQAv2-val2014
+1436,1436000,/content/outputs/vqav2_selected_images/COCO_val2014_000000001436.jpg,How many laptops is the man using?,3,,,VQAv2-val2014

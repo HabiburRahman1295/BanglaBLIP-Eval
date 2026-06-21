@@ -1,0 +1,10 @@
+Variant,Accuracy,Finding
+A: Without translation / Direct Bangla Any-side,0.004,Measures BLIP-2 behavior under direct Bangla prompts with fair EN/BN evaluation.
+B: MT-English / Translation-Assisted,0.472,Measures the effect of converting Bangla questions back into English before BLIP-2 inference.
+C: English Oracle,0.54,Uses the original VQAv2 English question as an upper reference prompt.
+D: Translation-assisted Bangla-side,0.292,Evaluates the English answer after translating it back into Bangla.
+E: Prompt template = basic,0.0,"Small-subset prompt template ablation using MT-English prompts, n=50."
+E: Prompt template = vqa,0.46,"Small-subset prompt template ablation using MT-English prompts, n=50."
+E: Prompt template = short_answer,0.38,"Small-subset prompt template ablation using MT-English prompts, n=50."
+F1: Raw exact match,0.22,Strict string equality after lowercasing for MT-English predictions.
+F2: Normalized/relaxed match,0.472,"Uses answer normalization, articles, numeric mapping, yes/no mapping, and short-answer substring equivalence."

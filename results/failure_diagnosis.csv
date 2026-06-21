@@ -1,0 +1,26 @@
+Method,Failure Type,Count,Percentage
+Direct Bangla,Language Understanding Error,288,57.599999999999994
+Direct Bangla,Answer Language/Format Error,210,42.0
+Direct Bangla,Correct,2,0.4
+MT-English / Translation-Assisted,Correct,236,47.199999999999996
+MT-English / Translation-Assisted,Yes/No Error,62,12.4
+MT-English / Translation-Assisted,Translation Error,48,9.6
+MT-English / Translation-Assisted,Hallucination,42,8.4
+MT-English / Translation-Assisted,Object Error,36,7.199999999999999
+MT-English / Translation-Assisted,Attribute Error,25,5.0
+MT-English / Translation-Assisted,Action Error,22,4.3999999999999995
+MT-English / Translation-Assisted,Relation Error,14,2.8000000000000003
+MT-English / Translation-Assisted,Visual/Reasoning Error,9,1.7999999999999998
+MT-English / Translation-Assisted,Scene Error,3,0.6
+MT-English / Translation-Assisted,Counting Error,2,0.4
+MT-English / Translation-Assisted,Translation Hurt/Error,1,0.2
+English Oracle,Correct,270,54.0
+English Oracle,Yes/No Error,52,10.4
+English Oracle,Hallucination,40,8.0
+English Oracle,Counting Error,38,7.6
+English Oracle,Object Error,36,7.199999999999999
+English Oracle,Attribute Error,22,4.3999999999999995
+English Oracle,Action Error,20,4.0
+English Oracle,Relation Error,13,2.6
+English Oracle,Visual/Reasoning Error,8,1.6
+English Oracle,Scene Error,1,0.2

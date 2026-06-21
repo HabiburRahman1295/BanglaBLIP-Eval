@@ -1,0 +1,9 @@
+Method,Accuracy,Correct,Total
+English Oracle,0.54,270,500
+MT-English / Translation-Assisted,0.472,236,500
+Translation-Assisted BN-side,0.292,146,500
+Romanized Bangla,0.136,68,500
+Code-Mixed Bangla,0.024,12,500
+Direct Bangla (BN-side),0.004,2,500
+Direct Bangla (Any-side),0.004,2,500
+Direct Bangla (EN-side),0.002,1,500

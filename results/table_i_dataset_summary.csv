@@ -1,0 +1,8 @@
+Item,Value
+Dataset,Official VQAv2 validation subset
+Split,validation
+Sample size,500
+Unique images,500
+Question types,"action, attribute, color, counting, object, other, relation, scene, yes_no"
+Image directory,/content/outputs/vqav2_selected_images
+Evaluation note,"Direct Bangla is evaluated using EN-side, BN-side, and Any-side matching for fairness."
